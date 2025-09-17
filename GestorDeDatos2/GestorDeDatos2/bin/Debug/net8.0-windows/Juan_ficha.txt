@@ -1,0 +1,6 @@
+﻿FICHA
+Nombre: Juan
+Edad: 18
+Notas: 4.0, 4.0, 4.0
+Genero: Masculino
+Actividades: Deportes

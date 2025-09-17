@@ -1,0 +1,7 @@
+﻿FICHA DEL ESTUDIANTE
+-------------------
+Nombre: Nikol
+Edad: 17
+Notas: 5.0, 3.8, 4.0
+Género: Femenino
+Actividades: Musica

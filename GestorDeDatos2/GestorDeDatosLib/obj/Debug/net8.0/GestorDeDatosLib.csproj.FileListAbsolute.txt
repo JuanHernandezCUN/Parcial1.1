@@ -1,0 +1,11 @@
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\bin\Debug\net8.0\GestorDeDatosLib.deps.json
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\bin\Debug\net8.0\GestorDeDatosLib.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\bin\Debug\net8.0\GestorDeDatosLib.pdb
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\GestorDeDatosLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\GestorDeDatosLib.AssemblyInfoInputs.cache
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\GestorDeDatosLib.AssemblyInfo.cs
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\GestorDeDatosLib.csproj.CoreCompileInputs.cache
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\GestorDeDatosLib.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\refint\GestorDeDatosLib.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\GestorDeDatosLib.pdb
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatosLib\obj\Debug\net8.0\ref\GestorDeDatosLib.dll

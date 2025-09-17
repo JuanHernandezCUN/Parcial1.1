@@ -1,0 +1,16 @@
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.csproj.GenerateResource.cache
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.AssemblyInfoInputs.cache
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.AssemblyInfo.cs
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.csproj.CoreCompileInputs.cache
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\bin\Debug\net8.0-windows\GestorDeDatos2.exe
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\bin\Debug\net8.0-windows\GestorDeDatos2.deps.json
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\bin\Debug\net8.0-windows\GestorDeDatos2.runtimeconfig.json
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\bin\Debug\net8.0-windows\GestorDeDatos2.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\bin\Debug\net8.0-windows\GestorDeDatos2.pdb
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\refint\GestorDeDatos2.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.pdb
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos2.genruntimeconfig.cache
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\ref\GestorDeDatos2.dll
+C:\Users\juanh\source\repos\GestorDeDatos2\GestorDeDatos2\obj\Debug\net8.0-windows\GestorDeDatos.Form1.resources

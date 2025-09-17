@@ -1,0 +1,7 @@
+﻿FICHA DEL ESTUDIANTE
+-------------------
+Nombre: Luis
+Edad: 22
+Notas: 2.8, 3.0, 2.5
+Género: Masculino
+Actividades: Arte
